@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AccioJob – JavaScript Array Methods</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">ACCIOJOB · JAVASCRIPT PRACTICE</p>
+      <h1>Array Methods Assignment</h1>
+      <p class="subtitle">Practice <code>map()</code>, <code>forEach()</code>, <code>push()</code>, <code>filter()</code> and <code>concat()</code>.</p>
+    </header>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div><h2>Employee data</h2><p>Run each task and inspect the result below or in the browser console.</p></div>
+        <span class="count" id="employee-count">3 employees</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Name</th><th>Age</th><th>Profession</th></tr></thead>
+          <tbody id="employee-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Assignment tasks</h2>
+      <div class="actions">
+        <button data-task="map">Print developers · map()</button>
+        <button data-task="foreach">Print developers · forEach()</button>
+        <button data-task="add">Add employee · push()</button>
+        <button data-task="remove">Remove admins · filter()</button>
+        <button data-task="concat">Concatenate arrays · concat()</button>
+      </div>
+      <p class="hint">The task results are also printed to the browser console.</p>
+      <div class="result-heading"><h3>Output</h3><button class="clear" id="clear-output">Clear output</button></div>
+      <pre id="output" aria-live="polite">Select a task to see its output.</pre>
+    </section>
+    <footer>Built for the AccioJob JavaScript array methods assignment.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
